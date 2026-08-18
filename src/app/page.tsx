@@ -391,7 +391,7 @@ function StatsBar() {
 }
 
 export default function Home() {
-  const [bestScore, setBestScore] = useState(12);
+  const [bestScore, setBestScore] = useState(0);
 
   useEffect(() => {
     const score = getBestScore();
